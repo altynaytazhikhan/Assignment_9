@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 30px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a{
+    text-decoration: none;
+}
+
+header .logo{
+    width: 70px;
+}
+
+header nav{
+    width: 50%;
+}
+
+header nav ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 60px;
+}
+
+header nav ul li a {
+    color: black;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+header nav a:hover {
+    color: rgb(71, 100, 245);
+}
+
+header .btn{
+    background-color: rgb(71, 100, 245);
+    color: white;
+    padding: 9px 17px;
+    font-size: 16px;
+}
+
+.course_cards {
+    background: gray;
+    display: flex;
+    padding: 20px 5px;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.card {
+    height: 150px;
+    width: calc(33.3% - 10px);
+    padding: 15px 10px;
+    text-align: center;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card p{
+    text-align: left;
+}
+
+.card_1{
+    background-color: yellow;
+}
+
+.card_2{
+    background-color: aqua;
+}
+
+.card_3{
+    background-color: rgb(60, 255, 0);
+}
+
+.card_4{
+    background-color: rgb(255, 0, 0);
+}
+
+.card_5{
+    background-color: rgb(136, 0, 255);
+}
+
+.card_6{
+    background-color: rgb(255, 200, 0);
+}
